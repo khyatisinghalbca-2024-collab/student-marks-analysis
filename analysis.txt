@@ -1,0 +1,8 @@
+The dataset contains marks of 15 students in three subjects.
+
+Neha scored the highest overall marks.
+Rahul scored the lowest overall marks.
+
+English has the highest average marks.
+Maths shows moderate performance.
+Science performance varies across students.
